@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>VICO ARQ GROUP | Arquitectura, Construcción y Desarrollo Inmobiliario en CDMX</title>
+    <meta content="Desarrollo inmobiliario, arquitectura de interiores y construcción en CDMX. Experiencia comprobada, trato personal y calidad garantizada. Cotiza por WhatsApp." name="description"/>
+    <meta content="arquitectura cdmx, construcción santa ursula coapa, remodelación interiores, tablaroca, plomería, impermeabilización, desarrollo inmobiliario" name="keywords"/>
+    <meta content="#a83300" name="theme-color"/>
+
+    <!-- Open Graph Tags -->
+    <meta content="VICO ARQ GROUP | Arquitectura, Construcción y Desarrollo Inmobiliario en CDMX" property="og:title"/>
+    <meta content="Desarrollo inmobiliario, arquitectura de interiores y construcción en CDMX. Experiencia comprobada, trato personal y calidad garantizada. Cotiza por WhatsApp." property="og:description"/>
+    <meta content="website" property="og:type"/>
+    <meta content="https://lh3.googleusercontent.com/aida-public/AB6AXuBLcGNsiU5wy-NkUeAAyUJuuZ208ZaakiOL59g9pZypTybMAJafrtnFv0QFnTZJRvNGiA2RYPJkV9TT-LczKN82YDnj6s8GIN9sfUGCe5Se8YfSIgm8uXtUbcQIZ34I22dVvRcq-Tr_4_87HgwflNzSaSeFeK4fSCI5bKneahDoTf06pSddeZCZF1-uVGwB-4Nu3ZznTOrt6_e9F15a7J9H0MApoQkOI8k6aX643hoHSia1bbxwtfaajCqmZ-bWpBP4tg" property="og:image"/>
+    <meta content="https://mauriciosj06.github.io/vicoarq/" property="og:url"/>
+
+    <!-- Schema.org JSON-LD for LocalBusiness / GeneralContractor -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GeneralContractor",
+      "name": "VICO ARQ GROUP",
+      "description": "Somos un grupo dedicado al desarrollo inmobiliario y arquitectura de interiores. Nuestra experiencia se ve reflejada en los resultados, en el trato personal, en la calidad y la transparencia con que desarrollamos cada proyecto de principio a fin.",
+      "url": "https://mauriciosj06.github.io/vicoarq/",
+      "logo": "https://lh3.googleusercontent.com/aida-public/AB6AXuBLcGNsiU5wy-NkUeAAyUJuuZ208ZaakiOL59g9pZypTybMAJafrtnFv0QFnTZJRvNGiA2RYPJkV9TT-LczKN82YDnj6s8GIN9sfUGCe5Se8YfSIgm8uXtUbcQIZ34I22dVvRcq-Tr_4_87HgwflNzSaSeFeK4fSCI5bKneahDoTf06pSddeZCZF1-uVGwB-4Nu3ZznTOrt6_e9F15a7J9H0MApoQkOI8k6aX643hoHSia1bbxwtfaajCqmZ-bWpBP4tg",
+      "foundingDate": "2023-04-10",
+      "telephone": "+525568125741",
+      "email": "grupovicoarq@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle Juárez #49",
+        "addressLocality": "Santa Úrsula Coapa",
+        "addressRegion": "Ciudad de México",
+        "postalCode": "04650",
+        "addressCountry": "MX"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 19.300188681958434,
+        "longitude": -99.1417088239062
+      },
+      "sameAs": [
+        "https://www.facebook.com/vicoarqmexico/",
+        "https://www.construex.com.mx/exhibidores/vico_arq_group"
+      ]
+    }
+    </script>
+
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        /* Exact Industrial Precision Design System Colors */
+                        "surface": "#f9f9f9",
+                        "surface-dim": "#dadada",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#59413a",
+                        "inverse-surface": "#2f3131",
+                        "inverse-on-surface": "#f1f1f1",
+                        "outline": "#8d7168",
+                        "outline-variant": "#e1bfb5",
+                        "surface-tint": "#ac3400",
+                        "primary": "#a83300",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#cc4917",
+                        "on-primary-container": "#fffbff",
+                        "inverse-primary": "#ffb59d",
+                        "secondary": "#00668a",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#54c7ff",
+                        "on-secondary-container": "#00516f",
+                        "tertiary": "#5c5c5c",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#757474",
+                        "on-tertiary-container": "#fffcfb",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#ffdbd0",
+                        "primary-fixed-dim": "#ffb59d",
+                        "on-primary-fixed": "#390b00",
+                        "on-primary-fixed-variant": "#832600",
+                        "secondary-fixed": "#c4e7ff",
+                        "secondary-fixed-dim": "#7bd0ff",
+                        "on-secondary-fixed": "#001e2c",
+                        "on-secondary-fixed-variant": "#004c69",
+                        "tertiary-fixed": "#e4e2e1",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "background": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "surface-variant": "#e2e2e2",
+                        /* Alias mapped tokens */
+                        "brand-orange": "#a83300",
+                        "brand-blue": "#00668a",
+                        "brand-dark": "#1a1c1c",
+                        "brand-grey": "#5c5c5c",
+                        "brand-green": "#25D366"
+                    },
+                    borderRadius: {
+                        /* Todo debe ser RECTANGULAR (0px radius) - excepciones full permitidas */
+                        "DEFAULT": "0px",
+                        "none": "0px",
+                        "sm": "0px",
+                        "md": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "2xl": "0px",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "section-gap": "120px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Montserrat", "sans-serif"],
+                        "headline-lg": ["Montserrat", "sans-serif"],
+                        "headline-lg-mobile": ["Montserrat", "sans-serif"],
+                        "headline-md": ["Montserrat", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "label-caps": ["Inter", "sans-serif"],
+                        "technical-mono": ["Inter", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <link href="assets/css/styles.css" rel="stylesheet"/>
+    <!-- Custom JS -->
+    <script defer="" src="assets/js/main.js"></script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-brand-orange selection:text-white">
+
+<!-- Top Navigation -->
+<nav class="bg-white/95 backdrop-blur-md fixed top-0 w-full z-50 border-b border-surface-variant transition-all duration-300 px-margin-mobile md:px-margin-desktop py-4 flex justify-between items-center" id="navbar">
+    <a aria-label="VICO ARQ GROUP Inicio" class="font-display-lg text-xl md:text-2xl font-bold tracking-tighter text-brand-dark flex items-center gap-2" href="#inicio">
+        VICO ARQ GROUP
+    </a>
+    <div class="hidden md:flex gap-8 items-center">
+        <a class="text-brand-grey hover:text-brand-orange transition-colors font-medium" href="#servicios">Servicios</a>
+        <a class="text-brand-grey hover:text-brand-orange transition-colors font-medium" href="#portafolio">Portafolio</a>
+        <a class="text-brand-grey hover:text-brand-orange transition-colors font-medium" href="#proceso">Proceso</a>
+        <a class="text-brand-grey hover:text-brand-orange transition-colors font-medium" href="#equipo">Equipo</a>
+        <a class="text-brand-grey hover:text-brand-orange transition-colors font-medium" href="#faq">FAQ</a>
+        <a class="text-brand-grey hover:text-brand-orange transition-colors font-medium" href="#contacto">Contacto</a>
+    </div>
+    <a aria-label="Cotizar proyecto por WhatsApp" class="hidden md:inline-flex bg-brand-orange text-white px-6 py-2.5 font-bold uppercase text-xs tracking-wider hover:bg-brand-dark transition-colors duration-300" href="https://wa.me/525568125741?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20cotizar%20un%20proyecto" rel="noopener noreferrer" target="_blank">Cotizar</a>
+    <button aria-label="Abrir menú móvil" class="md:hidden text-brand-dark focus:outline-none" id="menu-btn">
+        <span class="material-symbols-outlined text-[32px]">menu</span>
+    </button>
+</nav>
+
+<!-- Mobile Menu Drawer Overlay -->
+<div aria-hidden="true" class="fixed inset-0 bg-brand-dark/60 backdrop-blur-sm z-[55] opacity-0 pointer-events-none transition-opacity duration-300 md:hidden" id="drawer-overlay"></div>
+
+<!-- Mobile Menu Drawer -->
+<aside aria-label="Menú de navegación móvil" class="fixed top-0 right-0 h-full w-4/5 max-w-sm bg-white z-[60] shadow-2xl translate-x-full transition-transform duration-300 flex flex-col justify-between p-6 md:hidden industrial-border-outline" id="mobile-drawer">
+    <div>
+        <div class="flex justify-between items-center pb-6 border-b border-surface-variant mb-6">
+            <span class="font-display-lg text-lg font-bold tracking-tighter text-brand-dark">VICO ARQ GROUP</span>
+            <button aria-label="Cerrar menú móvil" class="text-brand-dark p-1 hover:text-brand-orange transition-colors" id="close-drawer-btn">
+                <span class="material-symbols-outlined text-[28px]">close</span>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-5 text-lg font-bold text-brand-dark">
+            <a class="hover:text-brand-orange transition-colors py-1 flex items-center justify-between" href="#servicios">
+                <span>Servicios</span>
+                <span class="material-symbols-outlined text-sm text-brand-grey">arrow_forward</span>
+            </a>
+            <a class="hover:text-brand-orange transition-colors py-1 flex items-center justify-between" href="#portafolio">
+                <span>Portafolio</span>
+                <span class="material-symbols-outlined text-sm text-brand-grey">arrow_forward</span>
+            </a>
+            <a class="hover:text-brand-orange transition-colors py-1 flex items-center justify-between" href="#proceso">
+                <span>Proceso</span>
+                <span class="material-symbols-outlined text-sm text-brand-grey">arrow_forward</span>
+            </a>
+            <a class="hover:text-brand-orange transition-colors py-1 flex items-center justify-between" href="#equipo">
+                <span>Equipo</span>
+                <span class="material-symbols-outlined text-sm text-brand-grey">arrow_forward</span>
+            </a>
+            <a class="hover:text-brand-orange transition-colors py-1 flex items-center justify-between" href="#faq">
+                <span>FAQ</span>
+                <span class="material-symbols-outlined text-sm text-brand-grey">arrow_forward</span>
+            </a>
+            <a class="hover:text-brand-orange transition-colors py-1 flex items-center justify-between" href="#contacto">
+                <span>Contacto</span>
+                <span class="material-symbols-outlined text-sm text-brand-grey">arrow_forward</span>
+            </a>
+        </nav>
+    </div>
+    <div class="pt-6 border-t border-surface-variant flex flex-col gap-4">
+        <div class="flex items-center gap-3 text-xs text-brand-grey">
+            <span class="material-symbols-outlined text-brand-orange">location_on</span>
+            <span>Santa Úrsula Coapa, CDMX</span>
+        </div>
+        <a aria-label="Cotizar por WhatsApp desde menú móvil" class="w-full bg-brand-orange text-white py-4 flex items-center justify-center gap-2 font-bold uppercase text-xs tracking-wider hover:bg-brand-dark transition-colors duration-300" href="https://wa.me/525568125741?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20cotizar%20un%20proyecto" rel="noopener noreferrer" target="_blank">
+            <span class="material-symbols-outlined text-base">chat</span>
+            Cotizar por WhatsApp
+        </a>
+    </div>
+</aside>
+
+<!-- Floating WhatsApp FAB -->
+<div class="fixed bottom-6 right-6 z-50 flex items-center gap-3 group">
+    <span class="bg-brand-dark text-white text-xs font-bold px-3.5 py-2 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none shadow-lg industrial-border hidden sm:block">
+        Cotiza tu proyecto
+    </span>
+    <a aria-label="Cotizar tu proyecto por WhatsApp" class="w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-xl pulse-green hover:scale-110 transition-transform" href="https://wa.me/525568125741?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20cotizar%20un%20proyecto" rel="noopener noreferrer" target="_blank" title="Cotiza tu proyecto">
+        <span class="material-symbols-outlined text-[32px]">chat</span>
+    </a>
+</div>
+
+<!-- 1. HERO -->
+<section class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden" id="inicio">
+    <div class="absolute inset-0 z-0">
+        <img alt="Proyecto arquitectónico moderno VICO ARQ" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsX4l7RCL3xmnsU-y0m0yTvZA5LF6CuR8v8aKlFgBw9vISfpqANeeeylVx32ibFxzVOmcZVFXVYGdG7lPqQOIql4UErRj0dirqh69WmAS0kI0NYRLQ449KWkrqnFgI-5P-0ijqgDGqa9iLGHlzag9rHtftJR5XEdr5gVvfEBlq7fbDAhcPeUJSnork1dM2m1b_-23vOoFErjbLlUGeuZR8K7kyyY9JDWlCEXlPDwZb9HYSJBuKvfpKJD_o"/>
+        <div class="absolute inset-0 bg-brand-dark/70 mix-blend-multiply"></div>
+    </div>
+    <div class="relative z-10 w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop scroll-reveal">
+        <div class="max-w-4xl flex flex-col items-start gap-8">
+            <div class="bg-white p-4 shadow-2xl industrial-border">
+                <img alt="VICO ARQ GROUP Logo" class="w-32 h-32 md:w-48 md:h-48 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLcGNsiU5wy-NkUeAAyUJuuZ208ZaakiOL59g9pZypTybMAJafrtnFv0QFnTZJRvNGiA2RYPJkV9TT-LczKN82YDnj6s8GIN9sfUGCe5Se8YfSIgm8uXtUbcQIZ34I22dVvRcq-Tr_4_87HgwflNzSaSeFeK4fSCI5bKneahDoTf06pSddeZCZF1-uVGwB-4Nu3ZznTOrt6_e9F15a7J9H0MApoQkOI8k6aX643hoHSia1bbxwtfaajCqmZ-bWpBP4tg"/>
+            </div>
+            <h1 class="font-display-lg text-4xl md:text-7xl text-white leading-tight">
+                Desarrollo Inmobiliario, Arquitectura de Interiores y Construcción en CDMX
+            </h1>
+            <div class="flex flex-wrap gap-3">
+                <span class="border border-brand-orange text-brand-orange px-4 py-1.5 font-bold uppercase text-[10px] tracking-widest backdrop-blur-sm bg-brand-dark/40">Construcción</span>
+                <span class="border border-brand-blue text-brand-blue px-4 py-1.5 font-bold uppercase text-[10px] tracking-widest backdrop-blur-sm bg-brand-dark/40">Remodelación</span>
+                <span class="border border-white/50 text-white px-4 py-1.5 font-bold uppercase text-[10px] tracking-widest backdrop-blur-sm bg-brand-dark/40">Arquitectura</span>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                <a aria-label="Consultar por WhatsApp con VICO ARQ" class="inline-flex items-center justify-center gap-2 bg-brand-orange text-white px-8 py-4 font-bold uppercase text-sm tracking-wider hover:bg-white hover:text-brand-orange transition-all duration-300" href="https://wa.me/525568125741?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20cotizar%20un%20proyecto" rel="noopener noreferrer" target="_blank">
+                    <span class="material-symbols-outlined">chat</span>
+                    Consulta por WhatsApp
+                </a>
+                <a aria-label="Ver proyectos realizados" class="inline-flex items-center justify-center gap-2 border-2 border-white text-white px-8 py-4 font-bold uppercase text-sm tracking-wider hover:bg-white hover:text-brand-dark transition-all duration-300" href="#portafolio">
+                    Ver Proyectos
+                </a>
+            </div>
+            <a class="flex items-center gap-2 text-white/90 font-medium mt-4 hover:text-brand-orange transition-colors" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Juárez+49,+Santa+Úrsula+Coapa,+Ciudad+de+México,+04650" rel="noopener noreferrer" target="_blank" title="Abrir en Google Maps">
+                <span class="material-symbols-outlined text-brand-orange">location_on</span>
+                <span>Calle Juárez #49, Santa Úrsula Coapa, CDMX</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- 2. VALUE PROP -->
+<section class="py-20 concrete-texture px-margin-mobile md:px-margin-desktop">
+    <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+        <!-- Card 1 -->
+        <div class="bg-white p-8 shadow-sm border-b-4 border-brand-orange group hover:-translate-y-1 transition-transform industrial-border scroll-reveal" data-delay="0">
+            <div class="w-16 h-16 mb-6 overflow-hidden">
+                <img alt="Icono Experiencia Comprobada" class="w-full h-full object-contain scale-[2] origin-top-left" src="https://lh3.googleusercontent.com/aida/AP1WRLsBOFBxb6vd_BbLxLQXgucEmPnaA3RdoC6J06Q2StcJYOYWi-XmedYhad17Kx3Qr2tqZLBREjXxCZj9MrO-VCjFMxRLbdKSfEZpv1iFVjPP6VNrtxoVrcYpQMXjN7KHjJdwZ8VKjzjNLG6-Ui-DtZQSPtbLUqwZyKbjhIVqEgp6FVMQCMw-Z5I5SJewffu3fukrvMMmYO-j3fN27hsmQQURtjuFki5aMQIxWzWOUA6rXTMl-c-lDklHBQ"/>
+            </div>
+            <h3 class="font-display-lg text-xl mb-3 font-bold text-brand-dark">Experiencia Comprobada</h3>
+            <p class="text-brand-grey text-sm leading-relaxed">Años de excelencia técnica en el competitivo mercado inmobiliario de la Ciudad de México.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-white p-8 shadow-sm border-b-4 border-brand-blue group hover:-translate-y-1 transition-transform industrial-border scroll-reveal" data-delay="100">
+            <div class="w-16 h-16 mb-6 overflow-hidden">
+                <img alt="Icono Trato Personal" class="w-full h-full object-contain scale-[2] origin-top-right" src="https://lh3.googleusercontent.com/aida/AP1WRLsBOFBxb6vd_BbLxLQXgucEmPnaA3RdoC6J06Q2StcJYOYWi-XmedYhad17Kx3Qr2tqZLBREjXxCZj9MrO-VCjFMxRLbdKSfEZpv1iFVjPP6VNrtxoVrcYpQMXjN7KHjJdwZ8VKjzjNLG6-Ui-DtZQSPtbLUqwZyKbjhIVqEgp6FVMQCMw-Z5I5SJewffu3fukrvMMmYO-j3fN27hsmQQURtjuFki5aMQIxWzWOUA6rXTMl-c-lDklHBQ"/>
+            </div>
+            <h3 class="font-display-lg text-xl mb-3 font-bold text-brand-dark">Trato Personal</h3>
+            <p class="text-brand-grey text-sm leading-relaxed">Comunicación directa, honesta y transparente en cada una de las fases de su proyecto.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-white p-8 shadow-sm border-b-4 border-brand-orange group hover:-translate-y-1 transition-transform industrial-border scroll-reveal" data-delay="200">
+            <div class="w-16 h-16 mb-6 overflow-hidden">
+                <img alt="Icono Calidad Garantizada" class="w-full h-full object-contain scale-[2] origin-bottom-left" src="https://lh3.googleusercontent.com/aida/AP1WRLsBOFBxb6vd_BbLxLQXgucEmPnaA3RdoC6J06Q2StcJYOYWi-XmedYhad17Kx3Qr2tqZLBREjXxCZj9MrO-VCjFMxRLbdKSfEZpv1iFVjPP6VNrtxoVrcYpQMXjN7KHjJdwZ8VKjzjNLG6-Ui-DtZQSPtbLUqwZyKbjhIVqEgp6FVMQCMw-Z5I5SJewffu3fukrvMMmYO-j3fN27hsmQQURtjuFki5aMQIxWzWOUA6rXTMl-c-lDklHBQ"/>
+            </div>
+            <h3 class="font-display-lg text-xl mb-3 font-bold text-brand-dark">Calidad Garantizada</h3>
+            <p class="text-brand-grey text-sm leading-relaxed">Materiales premium y mano de obra altamente especializada bajo un riguroso control técnico.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="bg-white p-8 shadow-sm border-b-4 border-brand-blue group hover:-translate-y-1 transition-transform industrial-border scroll-reveal" data-delay="300">
+            <div class="w-16 h-16 mb-6 overflow-hidden">
+                <img alt="Icono Proyectos Integrales" class="w-full h-full object-contain scale-[2] origin-bottom-right" src="https://lh3.googleusercontent.com/aida/AP1WRLsBOFBxb6vd_BbLxLQXgucEmPnaA3RdoC6J06Q2StcJYOYWi-XmedYhad17Kx3Qr2tqZLBREjXxCZj9MrO-VCjFMxRLbdKSfEZpv1iFVjPP6VNrtxoVrcYpQMXjN7KHjJdwZ8VKjzjNLG6-Ui-DtZQSPtbLUqwZyKbjhIVqEgp6FVMQCMw-Z5I5SJewffu3fukrvMMmYO-j3fN27hsmQQURtjuFki5aMQIxWzWOUA6rXTMl-c-lDklHBQ"/>
+            </div>
+            <h3 class="font-display-lg text-xl mb-3 font-bold text-brand-dark">Proyectos Integrales</h3>
+            <p class="text-brand-grey text-sm leading-relaxed">Desde la conceptualización arquitectónica inicial hasta la entrega final llave en mano.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 3. CATÁLOGO DE SERVICIOS -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-white" id="servicios">
+    <div class="max-w-[1440px] mx-auto text-center mb-16 scroll-reveal">
+        <h2 class="font-display-lg text-3xl md:text-5xl font-bold text-brand-dark mb-4 uppercase tracking-tight">Catálogo de Servicios</h2>
+        <div class="h-1 w-24 bg-brand-orange mx-auto"></div>
+    </div>
+    <div class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <!-- Servicio 1: Tablaroca -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="0">
+            <span class="material-symbols-outlined text-brand-orange text-4xl mb-4">architecture</span>
+            <h4 class="font-bold text-lg mb-2">Tablaroca</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Muros divisorios, plafones falsos y diseños decorativos con acabados perfectos.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 2: Acero -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="50">
+            <span class="material-symbols-outlined text-brand-blue text-4xl mb-4">construction</span>
+            <h4 class="font-bold text-lg mb-2">Estructuras Acero</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Refuerzos estructurales y herrería arquitectónica de alta resistencia.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 3: Plomería -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="100">
+            <span class="material-symbols-outlined text-brand-orange text-4xl mb-4">plumbing</span>
+            <h4 class="font-bold text-lg mb-2">Plomería</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Instalaciones hidráulicas y sanitarias con tecnología de vanguardia.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 4: Cancelería -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="150">
+            <span class="material-symbols-outlined text-brand-blue text-4xl mb-4">grid_view</span>
+            <h4 class="font-bold text-lg mb-2">Cancelería</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Aluminio y cristal templado para fachadas, baños y áreas comunes.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 5: Eléctricas -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="200">
+            <span class="material-symbols-outlined text-brand-orange text-4xl mb-4">electrical_services</span>
+            <h4 class="font-bold text-lg mb-2">Inst. Eléctricas</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Sistemas de potencia, iluminación y tableros bajo norma oficial.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 6: Pérgola -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="250">
+            <span class="material-symbols-outlined text-brand-blue text-4xl mb-4">deck</span>
+            <h4 class="font-bold text-lg mb-2">Pérgolas</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Diseño y construcción de espacios exteriores con madera y acero.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 7: Remodelación -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="300">
+            <span class="material-symbols-outlined text-brand-orange text-4xl mb-4">home_repair_service</span>
+            <h4 class="font-bold text-lg mb-2">Remodelación</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Transformación total de espacios residenciales y comerciales.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 8: Impermeabilizante -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="350">
+            <span class="material-symbols-outlined text-brand-blue text-4xl mb-4">umbrella</span>
+            <h4 class="font-bold text-lg mb-2">Impermeabilización</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Protección profesional contra humedad en azoteas y cimentaciones.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 9: Iluminación LED -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="400">
+            <span class="material-symbols-outlined text-brand-orange text-4xl mb-4">lightbulb</span>
+            <h4 class="font-bold text-lg mb-2">Iluminación LED</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Diseño lumínico eficiente para realzar la arquitectura de su espacio.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+        <!-- Servicio 10: Pintura y Acabados -->
+        <div class="industrial-border p-6 hover:shadow-lg transition-shadow bg-surface-bright flex flex-col h-full scroll-reveal" data-delay="450">
+            <span class="material-symbols-outlined text-brand-blue text-4xl mb-4">format_paint</span>
+            <h4 class="font-bold text-lg mb-2">Pintura y Acabados</h4>
+            <p class="text-sm text-brand-grey mb-6 flex-grow">Acabados finos, pastas y aplicación de pintura de alta durabilidad.</p>
+            <a class="text-brand-blue font-bold text-xs uppercase hover:underline" href="#contacto">Ver detalles →</a>
+        </div>
+    </div>
+</section>
+
+<!-- 4. PORTAFOLIO -->
+<section class="py-section-gap bg-brand-dark text-white overflow-hidden" id="portafolio">
+    <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop mb-16 scroll-reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+            <div class="max-w-2xl">
+                <h2 class="font-display-lg text-3xl md:text-5xl font-bold mb-6">Portafolio de Proyectos</h2>
+                <p class="text-white/70 text-lg">"Transformamos spaces con precisión técnica y una visión arquitectónica innovadora en cada detalle."</p>
+            </div>
+            <a class="inline-flex items-center gap-2 border-b-2 border-brand-orange pb-2 font-bold uppercase tracking-widest hover:text-brand-orange transition-colors" href="https://www.facebook.com/vicoarqmexico/" rel="noopener noreferrer" target="_blank">
+                Ver más en Facebook
+                <span class="material-symbols-outlined">trending_flat</span>
+            </a>
+        </div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-2 px-2 scroll-reveal">
+        <div class="relative group aspect-square overflow-hidden industrial-border">
+            <img alt="Proyecto de Construcción Estructural CDMX" class="w-full h-full object-cover portfolio-img" src="https://lh3.googleusercontent.com/aida/AP1WRLuVCUvCnSwQcey7fbMm8XuwaQCqAR0HS3WVdy883GtvINi0n9qcoAtpv92v3UM42-uEfpbaoOrhG9j6tIQlMeijUwrPRgvY0La7KSSs6XTXJ-2sRKv_bnasOzz2J7hrQe-s-oY9Lw1-5HvQgsfJ_J0I01RSvmx9GCmpppTStXYrLqD-UA8NOonpkM1SQOfks1ApLPFCXbuqwoW7gCCQ-_wV9X8whckTQP4tB00fLJd9b9QVjMCo_Wzi0wc"/>
+            <div class="absolute inset-0 bg-brand-orange/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4">
+                <p class="text-white font-bold text-center text-sm md:text-base tracking-wide">Construcción Estructural CDMX</p>
+            </div>
+        </div>
+        <div class="relative group aspect-square overflow-hidden industrial-border">
+            <img alt="Proyecto Residencial Santa Fe" class="w-full h-full object-cover portfolio-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGFeN4NJIaZvs4wl0Vr6J3uS42xhtMN_Bw2qUxF7JtrLUsHGOJPxCmA1ym0VG_J_afDswcwahxf_s_37fE3UEB4BmLr6RhBpR4jwmBZDQ5p-b5D_N7k38RCXS68T0qwBwva0qqKK-R9KntVF_Ft2AfW69JRFgl5FRhNiS-oMFpCNyT03Zoe4sIjqOM-zzgwvTNQ_1NWnwTT2w5AC2s-h-Hcif7op7FnJ9e69jiezQS1FONn5vUV_3Q"/>
+            <div class="absolute inset-0 bg-brand-blue/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4">
+                <p class="text-white font-bold text-center text-sm md:text-base tracking-wide">Residencial Santa Fe</p>
+            </div>
+        </div>
+        <div class="relative group aspect-square overflow-hidden industrial-border">
+            <img alt="Proyecto Nave Industrial Vallejo" class="w-full h-full object-cover portfolio-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD15PxorciH3e7DY5U_3Whwv3PAZysCtwzr34Eo0nezHes63n0bPQ0m9R_NGH7BY4T26k5mFrHyqcfI1cgWxTqqfmcclz-a4sCbA5NS1lg4Rt-gRW7OYzfEQQ08Pau4UmUxPTn1XbbfognXY3j_3XpTHGtRY3i4LJEtwwKl75WUygNyzkHZltQnxQNUquE6vf6hcfOfeBNRvEL79p_F_AUoDO8uUfGbzJ_V7ib0HJu0R-OgdfCBvzXV"/>
+            <div class="absolute inset-0 bg-brand-orange/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4">
+                <p class="text-white font-bold text-center text-sm md:text-base tracking-wide">Nave Industrial Vallejo</p>
+            </div>
+        </div>
+        <div class="relative group aspect-square overflow-hidden industrial-border">
+            <img alt="Proyecto Remodelación Corporativa" class="w-full h-full object-cover portfolio-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhkpRFi0yu5AiHQZ1txUB7Ra8IqEY7ddtEe2apZAnbgXMCVA_joR9t_s8bgmVbr6aJV_vB5jdT8CpqdQ6xYisv5P1jinQbaBJzQYLS36PdNDRmO6aW8xWDvzkSPRwjkDFmETKGC_-ianOWc72HU5advO7Y6WAODTr1f1D-DXRtrs4okqHie_XXZaBV0ER7Nzs4DgyhhKEjuiP5xoDrsLz4J-TREGGijsLUNALBbbxiwfK2s4j1lcYU"/>
+            <div class="absolute inset-0 bg-brand-blue/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4">
+                <p class="text-white font-bold text-center text-sm md:text-base tracking-wide">Remodelación Corporativa</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 5. EQUIPO -->
+<section class="py-section-gap bg-surface-container-low px-margin-mobile md:px-margin-desktop" id="equipo">
+    <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="scroll-reveal">
+            <h2 class="font-display-lg text-3xl md:text-5xl font-bold text-brand-dark mb-8 uppercase">Nuestro Equipo</h2>
+            <p class="text-brand-grey text-lg leading-relaxed mb-6">
+                En VICO ARQ GROUP, contamos con un equipo multidisciplinario de arquitectos e ingenieros comprometidos con la excelencia. Nuestra pasión es materializar sus sueños con rigor técnico y calidez humana.
+            </p>
+            <div class="flex items-center gap-4 text-brand-orange font-bold text-xl">
+                <span class="material-symbols-outlined text-4xl">groups</span>
+                <span>Talento Mexicano de Clase Mundial</span>
+            </div>
+        </div>
+        <div class="grid grid-cols-2 gap-4 scroll-reveal">
+            <div class="bg-white p-4 shadow-sm industrial-border text-center">
+                <div class="w-24 h-24 mx-auto bg-brand-grey rounded-full mb-4 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-5xl">person</span>
+                </div>
+                <h4 class="font-bold">Ing. Arq. Rodrigo V.</h4>
+                <p class="text-xs text-brand-orange font-bold uppercase">Director General</p>
+            </div>
+            <div class="bg-white p-4 shadow-sm industrial-border text-center">
+                <div class="w-24 h-24 mx-auto bg-brand-blue rounded-full mb-4 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-5xl">person</span>
+                </div>
+                <h4 class="font-bold">Arq. Sofía M.</h4>
+                <p class="text-xs text-brand-orange font-bold uppercase">Diseño de Interiores</p>
+            </div>
+            <div class="bg-white p-4 shadow-sm industrial-border text-center">
+                <div class="w-24 h-24 mx-auto bg-brand-orange rounded-full mb-4 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-5xl">person</span>
+                </div>
+                <h4 class="font-bold">Ing. Daniel L.</h4>
+                <p class="text-xs text-brand-orange font-bold uppercase">Jefe de Obra</p>
+            </div>
+            <div class="bg-white p-4 shadow-sm industrial-border text-center">
+                <div class="w-24 h-24 mx-auto bg-brand-grey rounded-full mb-4 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-5xl">person</span>
+                </div>
+                <h4 class="font-bold">Arq. Carlos R.</h4>
+                <p class="text-xs text-brand-orange font-bold uppercase">Estructuras</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 6. PROCESO (3 PASOS) -->
+<section class="py-section-gap bg-white px-margin-mobile md:px-margin-desktop" id="proceso">
+    <div class="max-w-[1440px] mx-auto">
+        <div class="text-center mb-16 scroll-reveal">
+            <h2 class="font-display-lg text-3xl md:text-5xl font-bold text-brand-dark mb-4 uppercase">Nuestro Proceso</h2>
+            <p class="text-brand-grey">Metodología ágil y estructurada para el éxito de su proyecto.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative scroll-reveal">
+            <div class="absolute top-1/2 left-0 w-full h-0.5 bg-brand-grey/10 -translate-y-1/2 hidden md:block"></div>
+            <!-- Paso 1 -->
+            <div class="relative bg-white p-8 flex flex-col items-center text-center group industrial-border">
+                <div class="text-6xl md:text-8xl font-black text-brand-orange/20 absolute -top-10 group-hover:text-brand-orange/40 transition-colors">01</div>
+                <div class="w-16 h-16 bg-brand-orange text-white rounded-full flex items-center justify-center mb-6 z-10">
+                    <span class="material-symbols-outlined text-3xl">chat_bubble</span>
+                </div>
+                <h3 class="font-bold text-xl mb-4">Consulta y Visita</h3>
+                <p class="text-brand-grey text-sm">Entendemos sus necesidades y realizamos un levantamiento técnico en el sitio sin costo inicial.</p>
+            </div>
+            <!-- Paso 2 -->
+            <div class="relative bg-white p-8 flex flex-col items-center text-center group industrial-border">
+                <div class="text-6xl md:text-8xl font-black text-brand-blue/20 absolute -top-10 group-hover:text-brand-blue/40 transition-colors">02</div>
+                <div class="w-16 h-16 bg-brand-blue text-white rounded-full flex items-center justify-center mb-6 z-10">
+                    <span class="material-symbols-outlined text-3xl">architecture</span>
+                </div>
+                <h3 class="font-bold text-xl mb-4">Diseño y Propuesta</h3>
+                <p class="text-brand-grey text-sm">Presentamos planos detallados, renders 3D y una cotización transparente llave en mano.</p>
+            </div>
+            <!-- Paso 3 -->
+            <div class="relative bg-white p-8 flex flex-col items-center text-center group industrial-border">
+                <div class="text-6xl md:text-8xl font-black text-brand-orange/20 absolute -top-10 group-hover:text-brand-orange/40 transition-colors">03</div>
+                <div class="w-16 h-16 bg-brand-orange text-white rounded-full flex items-center justify-center mb-6 z-10">
+                    <span class="material-symbols-outlined text-3xl">task_alt</span>
+                </div>
+                <h3 class="font-bold text-xl mb-4">Ejecución y Entrega</h3>
+                <p class="text-brand-grey text-sm">Construcción bajo supervisión estricta, cumpliendo plazos y superando estándares de calidad.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 7. TESTIMONIOS -->
+<section class="py-20 concrete-texture px-margin-mobile md:px-margin-desktop" id="testimonios">
+    <div class="max-w-[1440px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 scroll-reveal">
+            <div class="bg-white p-8 shadow-md relative industrial-border">
+                <span class="material-symbols-outlined text-brand-orange absolute top-6 right-8 text-4xl opacity-20">format_quote</span>
+                <div class="flex text-brand-orange mb-4">
+                    <span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span>
+                </div>
+                <p class="text-brand-dark italic mb-6">"Excelente servicio en la remodelación de mi oficina. Cumplieron con el presupuesto y el tiempo prometido. Muy profesionales."</p>
+                <div class="font-bold text-brand-dark">- Arq. Fernando Trejo</div>
+            </div>
+            <div class="bg-white p-8 shadow-md relative industrial-border">
+                <span class="material-symbols-outlined text-brand-blue absolute top-6 right-8 text-4xl opacity-20">format_quote</span>
+                <div class="flex text-brand-orange mb-4">
+                    <span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span><span class="material-symbols-outlined fill-icon">star</span>
+                </div>
+                <p class="text-brand-dark italic mb-6">"La instalación de las pérgolas en mi terraza quedó impecable. El equipo es muy limpio y detallista en su trabajo."</p>
+                <div class="font-bold text-brand-dark">- Lucía Villarreal</div>
+            </div>
+            <div class="bg-brand-blue p-8 shadow-md flex flex-col justify-center items-center text-center text-white industrial-border">
+                <img alt="Facebook Icon" class="w-12 h-12 mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7XhduU9SwCJunSoqmaCSoBysnwOSB1XLKo5nM_b5myM8Qa05beOx3gPe-SJVRICQkvvAAXOoAT9JsdmiDV3BzBjiViXnwiegMY7eMvUiTmEawx1C11cP4IjfMyOUAdZG8N2e8Ai-maeqHvLwikScfi_IMcl8HpX0b48EgqZATjJg1TGnNTJ_J4QYL6g_Br7CdVkcP8YxrQPwYslOLDRny1DleZOEzEvZkxzg9-ad_HSlGJX_arFd2"/>
+                <h4 class="font-bold text-xl mb-2">Síguenos en Facebook</h4>
+                <p class="text-white/80 mb-6">VICO ARQ Mexico</p>
+                <a class="bg-white text-brand-blue px-6 py-2.5 font-bold text-xs uppercase tracking-wider hover:bg-brand-dark hover:text-white transition-all" href="https://www.facebook.com/vicoarqmexico/" rel="noopener noreferrer" target="_blank">Ver comunidad</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 8. FAQ -->
+<section class="py-section-gap bg-white px-margin-mobile md:px-margin-desktop" id="faq">
+    <div class="max-w-3xl mx-auto scroll-reveal">
+        <h2 class="font-display-lg text-3xl md:text-5xl font-bold text-brand-dark mb-12 text-center uppercase">Preguntas Frecuentes</h2>
+        <div class="space-y-4">
+            <details class="group industrial-border bg-surface-container-low" open="">
+                <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-lg select-none">
+                    ¿Cuál es su zona de cobertura?
+                    <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <div class="px-6 pb-6 pt-2 text-brand-grey leading-relaxed faq-content">
+                    Atendemos principalmente en la Ciudad de México y Área Metropolitana, con disponibilidad para proyectos especiales en estados vecinos dependiendo de la magnitud de la obra.
+                </div>
+            </details>
+            <details class="group industrial-border bg-surface-container-low">
+                <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-lg select-none">
+                    ¿Cobran por la visita técnica y cotización?
+                    <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <div class="px-6 pb-6 pt-2 text-brand-grey leading-relaxed faq-content">
+                    La primera visita técnica y el presupuesto inicial son totalmente gratuitos y sin compromiso en la CDMX. Queremos que nos conozca y confíe en nuestra capacidad.
+                </div>
+            </details>
+            <details class="group industrial-border bg-surface-container-low">
+                <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-lg select-none">
+                    ¿Ofrecen garantía sobre sus trabajos?
+                    <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <div class="px-6 pb-6 pt-2 text-brand-grey leading-relaxed faq-content">
+                    Sí, todos nuestros trabajos cuentan con garantía por escrito que cubre vicios ocultos y defectos de mano de obra por 12 meses después de la entrega.
+                </div>
+            </details>
+            <details class="group industrial-border bg-surface-container-low">
+                <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-lg select-none">
+                    ¿Manejan sistemas de pago por etapas?
+                    <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <div class="px-6 pb-6 pt-2 text-brand-grey leading-relaxed faq-content">
+                    Totalmente. Estructuramos el pago de acuerdo al avance de obra (estimaciones semanales o quincenales), lo que brinda seguridad financiera a nuestros clientes.
+                </div>
+            </details>
+            <details class="group industrial-border bg-surface-container-low">
+                <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-lg select-none">
+                    ¿Cuánto tiempo toma iniciar una obra?
+                    <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <div class="px-6 pb-6 pt-2 text-brand-grey leading-relaxed faq-content">
+                    Una vez aceptada la propuesta y firmado el contrato, podemos movilizar equipo y materiales en un plazo de 3 a 5 días hábiles.
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- 9. CONTACTO -->
+<section class="py-section-gap bg-brand-dark px-margin-mobile md:px-margin-desktop" id="contacto">
+    <div class="max-w-[1440px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 scroll-reveal">
+            <div class="lg:col-span-5 text-white">
+                <h2 class="font-display-lg text-3xl md:text-5xl font-bold mb-8 uppercase text-brand-orange">Contáctanos</h2>
+                <p class="text-white/70 mb-12 text-lg">Estamos listos para iniciar su proyecto. Elija el medio de su preferencia para recibir atención inmediata.</p>
+                <div class="space-y-6">
+                    <a aria-label="Llamar al teléfono de VICO ARQ" class="flex items-center gap-4 group" href="tel:+525568125741">
+                        <div class="w-12 h-12 bg-brand-orange/20 rounded-full flex items-center justify-center group-hover:bg-brand-orange transition-colors">
+                            <span class="material-symbols-outlined text-brand-orange group-hover:text-white">call</span>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold uppercase text-white/50">Teléfono</p>
+                            <p class="text-xl font-bold">55 6812 5741</p>
+                        </div>
+                    </a>
+                    <a aria-label="Enviar mensaje por WhatsApp a VICO ARQ" class="flex items-center gap-4 group" href="https://wa.me/525568125741?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20cotizar%20un%20proyecto" rel="noopener noreferrer" target="_blank">
+                        <div class="w-12 h-12 bg-brand-green/20 rounded-full flex items-center justify-center group-hover:bg-brand-green transition-colors">
+                            <span class="material-symbols-outlined text-brand-green group-hover:text-white">chat</span>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold uppercase text-white/50">WhatsApp</p>
+                            <p class="text-xl font-bold">Enviar Mensaje</p>
+                        </div>
+                    </a>
+                    <a aria-label="Enviar correo a VICO ARQ" class="flex items-center gap-4 group" href="mailto:grupovicoarq@outlook.com">
+                        <div class="w-12 h-12 bg-brand-blue/20 rounded-full flex items-center justify-center group-hover:bg-brand-blue transition-colors">
+                            <span class="material-symbols-outlined text-brand-blue group-hover:text-white">mail</span>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold uppercase text-white/50">Email</p>
+                            <p class="text-xl font-bold">grupovicoarq@outlook.com</p>
+                        </div>
+                    </a>
+                    <a aria-label="Ubicación en Google Maps de VICO ARQ" class="flex items-center gap-4 group" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Juárez+49,+Santa+Úrsula+Coapa,+Ciudad+de+México,+04650" rel="noopener noreferrer" target="_blank">
+                        <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center group-hover:bg-brand-orange transition-colors">
+                            <span class="material-symbols-outlined text-white group-hover:text-white">location_on</span>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold uppercase text-white/50">Ubicación</p>
+                            <p class="text-base font-bold text-white/90 group-hover:text-white transition-colors">Calle Juárez #49, Santa Úrsula Coapa, CDMX, 04650</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-7 bg-white p-8 md:p-12 shadow-2xl relative overflow-hidden industrial-border">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-brand-orange/10 rotate-45 translate-x-16 -translate-y-16"></div>
+                <h3 class="font-display-lg text-2xl font-bold text-brand-dark mb-4">¿Desea una cotización rápida?</h3>
+                <p class="text-brand-grey mb-8">Nuestros asesores están disponibles vía WhatsApp para responder sus dudas y agendar una visita en menos de 5 minutos.</p>
+                <a aria-label="Cotizar ahora por WhatsApp" class="w-full bg-brand-green text-white py-6 flex items-center justify-center gap-4 font-bold text-xl uppercase tracking-widest hover:bg-[#1ebd5e] transition-all pulse-green" href="https://wa.me/525568125741?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20cotizar%20un%20proyecto" rel="noopener noreferrer" target="_blank">
+                    <span class="material-symbols-outlined text-3xl">chat</span>
+                    Cotizar por WhatsApp
+                </a>
+                <div class="mt-12 w-full h-64 md:h-[300px] industrial-border overflow-hidden map-container relative">
+                    <iframe allowfullscreen="" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3765.158739199347!2d-99.1417088239062!3d19.300188681958434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce005d55555555%3A0x0!2zMTnCsDE4JzAwLjciTiA5OcKwMDgnMjEuNyJX!5e0!3m2!1ses-419!2smx!4v1716000000000!5m2!1ses-419!2smx" style="border:0;" title="Mapa de ubicación VICO ARQ GROUP" width="100%"></iframe>
+                    <a class="absolute bottom-3 right-3 bg-white/95 text-brand-dark px-4 py-2 text-xs font-bold uppercase tracking-wider shadow-md hover:bg-brand-orange hover:text-white transition-colors flex items-center gap-1.5 industrial-border" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Juárez+49,+Santa+Úrsula+Coapa,+Ciudad+de+México,+04650" rel="noopener noreferrer" target="_blank">
+                        <span class="material-symbols-outlined text-sm">open_in_new</span>
+                        Abrir en Google Maps
+                    </a>
+                </div>
+                <p class="text-xs text-brand-grey mt-4 text-center">Calle Juárez #49, Santa Úrsula Coapa, Coyoacán, CDMX.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 10. FOOTER -->
+<footer class="bg-brand-grey text-white py-16 border-t border-white/5 px-margin-mobile md:px-margin-desktop">
+    <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div class="col-span-1 md:col-span-2">
+            <div class="font-display-lg text-2xl font-bold text-brand-orange mb-4">VICO ARQ GROUP</div>
+            <p class="text-white/70 max-w-sm mb-8 leading-relaxed">Líderes en soluciones arquitectónicas integrales. Transformamos ideas en estructuras sólidas con el sello de calidad VICO.</p>
+            <div class="flex gap-4">
+                <a aria-label="Facebook de VICO ARQ GROUP" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-brand-blue hover:border-brand-blue transition-all" href="https://www.facebook.com/vicoarqmexico/" rel="noopener noreferrer" target="_blank" title="Facebook">
+                    <img alt="FB" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZD68Hxz0AllULsB-whGU6XTLq0FCoUtqYL8z9MlQXGGCrhuUmcTidlCMIuss126n1H5IckV2B-rQw4Ch5JzWlCSF_MDp7op8N9CfoEpEh9oK5D8LTTDjnK9u34Ex5HQkvdm7UMBpp7oxOrhIcCzvh_leq6i71ipgmWfgAV5erj4BzspXPfsmkHKfw3h8c6zsBO8tR_y9hR0C61Q1tZppyTDaQ8TMHVrZifyQPgf70kUqWR-ISB7Hk"/>
+                </a>
+                <a aria-label="Perfil Construex de VICO ARQ GROUP" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-brand-orange hover:border-brand-orange transition-all text-white font-bold text-xs" href="https://www.construex.com.mx/exhibidores/vico_arq_group" rel="noopener noreferrer" target="_blank" title="Construex">
+                    CX
+                </a>
+            </div>
+        </div>
+        <div>
+            <h4 class="font-bold uppercase text-xs tracking-widest text-brand-orange mb-6">Navegación</h4>
+            <ul class="space-y-4 text-sm text-white/70">
+                <li><a class="hover:text-white transition-colors" href="#servicios">Servicios</a></li>
+                <li><a class="hover:text-white transition-colors" href="#portafolio">Portafolio</a></li>
+                <li><a class="hover:text-white transition-colors" href="#proceso">Nuestro Proceso</a></li>
+                <li><a class="hover:text-white transition-colors" href="#equipo">Equipo</a></li>
+                <li><a class="hover:text-white transition-colors" href="#faq">FAQ</a></li>
+                <li><a class="hover:text-white transition-colors" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-bold uppercase text-xs tracking-widest text-brand-orange mb-6">Legal &amp; Contacto</h4>
+            <ul class="space-y-4 text-sm text-white/70">
+                <li><a class="hover:text-white transition-colors" href="#contacto">Aviso de Privacidad</a></li>
+                <li><a class="hover:text-white transition-colors" href="#contacto">Términos de Servicio</a></li>
+                <li><a class="hover:text-white transition-colors" href="#contacto">Garantía de Obra</a></li>
+                <li class="pt-2 text-xs text-white/50">grupovicoarq@outlook.com</li>
+                <li class="text-xs text-white/50">Tel: +52 55 6812 5741</li>
+            </ul>
+        </div>
+    </div>
+    <div class="max-w-[1440px] mx-auto mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/50 uppercase tracking-widest">
+        <div>© 2026 VICO ARQ GROUP. Todos los derechos reservados.</div>
+        <div>Excelencia Técnica en Arquitectura y Construcción - México.</div>
+    </div>
+</footer>
+
+</body>
+</html>
